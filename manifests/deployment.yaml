@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: test-python-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: test-python-api
+  template:
+    metadata:
+      labels:
+        app: test-python-api
+    spec:
+      containers:
+      - name: test-python-api
+        image: ghcr.io/svvis90/test-python-api:f6499d909e4997cdbf154d17026389eb1248a191
+        ports:
+        - containerPort: 8080
