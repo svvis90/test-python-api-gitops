@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: test-python-api
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: test-python-api
