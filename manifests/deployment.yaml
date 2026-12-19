@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: test-python-api
-        image: ghcr.io/svvis90/test-python-api:f6499d909e4997cdbf154d17026389eb1248a191
+        image: ghcr.io/svvis90/test-python-api:6d718cd9c1ad5dd1d1485600e8ae5e62cfd27c05
         ports:
         - containerPort: 8080
