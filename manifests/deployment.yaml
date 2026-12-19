@@ -2,32 +2,18 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: test-python-api
-
 spec:
   replicas: 2
-
   selector:
     matchLabels:
       app: test-python-api
-
   template:
     metadata:
       labels:
         app: test-python-api
-
     spec:
       containers:
       - name: test-python-api
-
         image: ghcr.io/svvis90/test-python-api:6d718cd9c1ad5dd1d1485600e8ae5e62cfd27c05
-
         ports:
         - containerPort: 8080
-
-        readinessProbe:
-          httpGet:
-            path: /does-not-exist
-            port: 8080
-          initialDelaySeconds: 5
-          periodSeconds: 5
-          failureThreshold: 3
